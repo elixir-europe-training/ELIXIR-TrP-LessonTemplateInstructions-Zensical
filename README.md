@@ -1,8 +1,6 @@
 # ELIXIR Training Platform Lesson Template Instructions for Zensical
 
-The website is generated with Zensical, with the theme Material.
-
-This website is generated with [Zensical](https://zensical.org), the successor to MkDocs and Material for MkDocs.
+This website is generated with [Zensical](https://zensical.org), the successor to MkDocs and Material for MkDocs. It provides instructions for how to use this [ELIXIR Lesson Template](https://github.com/elixir-europe-training/ELIXIR-TrP-LessonTemplate-zensical)
 
 Clone this repository, then install the dependencies (a virtual environment is recommended):
 ```bash
